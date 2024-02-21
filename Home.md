@@ -5,6 +5,8 @@ Welcome to the technical writing wiki!
 
 ### Log on to the app
 
-| Field | Description|
+| **Field** | **Description** |
 --- | --- |
-| Full name | Enter your full name|
+| Full name | Enter your full name |
+| Password | Enter the required password |
+
